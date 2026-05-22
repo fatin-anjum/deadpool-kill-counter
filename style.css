@@ -1,0 +1,58 @@
+body{
+    background-image: url(images/deadpool.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color: aliceblue;
+}
+h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+h2{
+    margin-top: 0px;
+    margin-bottom: 20px;
+    font-size: 50px;
+}
+button{
+    display: block;
+    margin: 0 auto;
+    border:None;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color:white;
+    border-radius: 5px;
+    font-weight: bold;
+    width:200px;
+    margin-bottom: 5px;
+
+    cursor: pointer;
+    transition: all 0.1s ease;
+    box-shadow: 0 4px 0 rgb(80, 0, 0);
+
+}   
+#increament-btn{
+    background-color: rgb(142, 4, 4);
+}
+#increament-btn:active{
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 rgb(80, 0, 0);
+    
+}
+#increament-btn:hover{
+    background-color: rgb(97, 2, 2);
+}
+#save-btn{
+    background-color: rgb(142, 4, 4);
+}
+#save-btn:active{
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 rgb(80, 0, 0);
+    
+}
+#save-btn:hover{
+    background-color: rgb(97, 2, 2);
+}
